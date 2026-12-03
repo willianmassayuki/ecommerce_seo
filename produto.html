@@ -6,6 +6,7 @@
     <title>Cadeira Ergonômica Office Premium | NomeLoja</title>
     <meta name="description" content="Compre a Cadeira Ergonômica Office Premium com suporte lombar regulável. Parcele em até 10x sem juros e garanta frete grátis!">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/cart.js" defer></script>
     <script src="js/main.js" defer></script>
     <script src="js/produto.js" defer></script>
 </head>
@@ -21,6 +22,7 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="categoria.html?cat=escritorio">Escritório</a></li>
                     <li><a href="categoria.html?cat=gamer">Gamer</a></li>
+                    <li><a href="carrinho.html">Carrinho (<span data-cart-count>0</span>)</a></li>
                 </ul>
             </nav>
         </div>
@@ -74,7 +76,8 @@
                     <p id="produto-descricao" itemprop="description">Cadeira ergonômica certificada pela NR-17. Possui braços com regulagem tridimensional (3D), encosto reclinável em tela mesh respirável e suporte lombar adaptativo para garantir o máximo de conforto durante o expediente.</p>
                 </div>
 
-                <button class="btn-comprar" aria-label="Adicionar ao carrinho">Adicionar ao Carrinho</button>
+                <button class="btn-comprar" id="btn-adicionar" type="button" aria-label="Adicionar ao carrinho">Adicionar ao Carrinho</button>
+                <p id="feedback-carrinho" class="feedback-carrinho" role="status" aria-live="polite" hidden></p>
             </section>
         </div>
     </main>

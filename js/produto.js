@@ -42,6 +42,15 @@ document.addEventListener('DOMContentLoaded', async () => {
             <button aria-label="Visualizar detalhes do encosto"><img src="https://placehold.co/100x100/94a3b8/475569?text=Detalhes" alt="Detalhes de fabricação de ${produto.nome}" width="100" height="100"></button>
         `;
 
+        // 4. Carrinho: botão de adicionar
+        const btnAdicionar = document.getElementById('btn-adicionar');
+        const feedback = document.getElementById('feedback-carrinho');
+        btnAdicionar.addEventListener('click', () => {
+            Carrinho.adicionar(produto);
+            feedback.innerHTML = '✓ Produto adicionado. <a href="carrinho.html">Ver carrinho</a>';
+            feedback.hidden = false;
+        });
+
         // Ativa comportamento básico de troca de imagem da galeria (Acessibilidade + UX)
         const botoes = miniaturasContainer.querySelectorAll('button');
         botoes.forEach(botao => {

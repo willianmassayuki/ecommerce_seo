@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (itens.length === 0) {
             container.innerHTML = `
                 <p>Seu carrinho está vazio.</p>
-                <a href="index.html" class="btn btn-primary">Continuar comprando</a>`;
+                <a class="menu-link" href="index.html" class="btn btn-primary">Continuar comprando</a>`;
             return;
         }
 
@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <p class="carrinho-total">Subtotal: <strong>${formatarPreco(Carrinho.subtotal())}</strong></p>
             <p class="aviso">Frete calculado na próxima etapa.</p>
             <a href="checkout.html" class="btn btn-primary" id="btn-ir-checkout">Finalizar compra</a>
-            <a href="index.html" class="btn-link">Continuar comprando</a>`;
+            <a class="menu-link" href="index.html" class="btn-link">Continuar comprando</a>`;
     }
 
     container.addEventListener('click', (e) => {

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,11 @@
     <!-- GTM -->
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MDK9D6QK"></script>
     <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
     </script>
-    
+
     <!-- Meta Tags de SEO Básicas -->
     <title>Cadeiras de Alta Qualidade para Escritório e Gamer | NomeLoja</title>
     <meta name="description" content="Encontre a cadeira ideal para seu conforto. Modelos ergonômicos, gamers e para escritório com os melhores preços e entrega rápida. Confira!">
@@ -35,7 +36,7 @@
     <!-- Scripts com DEFER: Não bloqueiam a renderização do HTML (Melhora o LCP/FCP) -->
     <script src="js/cart.js" defer></script>
     <script src="js/main.js" defer></script>
-    
+
     <!-- Dados Estruturados (Schema.org) - Essencial para Rich Snippets no Google -->
     <script type="application/ld+json">
     {
@@ -48,6 +49,7 @@
     }
     </script>
 </head>
+
 <body>
 
     <!-- Acessibilidade: Link para pular direto para o conteúdo -->
@@ -55,15 +57,15 @@
 
     <header class="main-header">
         <div class="container header-container">
-            <a href="index.html" class="logo" aria-label="NomeLoja Home">
+            <a class="menu-link" href="index.html" class="logo" aria-label="NomeLoja Home">
                 <img src="https://placehold.co/150x40/0056b3/ffffff?text=NomeLoja" alt="Logo NomeLoja" width="150" height="40">
             </a>
             <nav class="main-nav" aria-label="Navegação Principal">
                 <ul>
-                    <li><a href="index.html" aria-current="page">Home</a></li>
-                    <li><a href="categoria.html?cat=escritorio">Escritório</a></li>
-                    <li><a href="categoria.html?cat=gamer">Gamer</a></li>
-                    <li><a href="carrinho.html">Carrinho (<span data-cart-count>0</span>)</a></li>
+                    <li><a class="menu-link" href="index.html" aria-current="page">Home</a></li>
+                    <li><a class="menu-link" href="categoria.html?cat=escritorio">Escritório</a></li>
+                    <li><a class="menu-link" href="categoria.html?cat=gamer">Gamer</a></li>
+                    <li><a class="menu-link" href="carrinho.html">Carrinho (<span data-cart-count>0</span>)</a></li>
                 </ul>
             </nav>
         </div>
@@ -76,7 +78,7 @@
                 <!-- h1 contendo a palavra-chave principal do negócio -->
                 <h1>Cadeiras Ergonômicas que Transformam sua Produtividade</h1>
                 <p>Sua postura agradece. Conheça a linha premium com até 10 anos de garantia.</p>
-                <a href="categoria.html" class="btn btn-primary">Ver Modelos Office</a>
+                <a class="menu-link" href="categoria.html" class="btn btn-primary">Ver Modelos Office</a>
             </div>
             <!-- Imagem LCP: SEM loading="lazy" e com fetchpriority="high" para carregar o mais rápido possível -->
             <img src="https://placehold.co/1920x600/1e293b/ffffff?text=Banner+Principal+Cadeiras" alt="Pessoa sentada confortavelmente em uma cadeira de escritório premium" fetchpriority="high" width="1920" height="600" class="hero-img">
@@ -100,7 +102,7 @@
             <div class="cta-text">
                 <h2>Procurando Alto Desempenho nos Games?</h2>
                 <p>A linha Gamer Pro possui ajuste 4D nos braços e inclinação de até 180°.</p>
-                <a href="categoria.html?cat=gamer" class="btn btn-primary" style="background:#334155;">Explorar Linha Gamer</a>
+                <a class="menu-link" href="categoria.html?cat=gamer" class="btn btn-primary" style="background:#334155;">Explorar Linha Gamer</a>
             </div>
             <!-- Imagem Secundária: COM loading="lazy" para não roubar banda do topo da página -->
             <div class="cta-image">
@@ -116,4 +118,5 @@
     </footer>
 
 </body>
+
 </html>

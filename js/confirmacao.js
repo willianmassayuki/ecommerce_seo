@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!pedido) {
         container.innerHTML = `
             <h1>Nenhum pedido encontrado</h1>
-            <a href="index.html" class="btn btn-primary">Voltar para a loja</a>`;
+            <a class="menu-link" href="index.html" class="btn btn-primary">Voltar para a loja</a>`;
         return;
     }
 
@@ -19,5 +19,5 @@ document.addEventListener('DOMContentLoaded', () => {
         <p>Frete (${pedido.freteNome}): ${pedido.frete === 0 ? 'Grátis' : formatarPreco(pedido.frete)}</p>
         <p>Pagamento: ${pedido.pagamento}</p>
         <p class="carrinho-total">Total: <strong>${formatarPreco(pedido.total)}</strong></p>
-        <a href="index.html" class="btn btn-primary">Continuar comprando</a>`;
+        <a class="menu-link" href="index.html" class="btn btn-primary">Continuar comprando</a>`;
 });
